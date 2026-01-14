@@ -21,7 +21,6 @@
 npm-debug.log*
 
 # env files (can opt-in for committing if needed)
-.env*
 !.env.example
 
 # vercel
@@ -30,3 +29,4 @@ npm-debug.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+config.bat
